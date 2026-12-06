@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <app_config version="1">
     <ui>
-        <logo>https://jlmarquez65.github.io/cfg897/main/logo.png</logo>
-        <iconoradio>https://jlmarquez65.github.io/cfg897/main/radio.png</iconoradio>
-        <iconotv>https://jlmarquez65.github.io/cfg897/tv.png</iconotv>
-        <background>https://jlmarquez65.github.io/cfg897/main/fondoapp.jpg</background>
+        <logo>https://raw.githubusercontent.com/jlmarquez65/cfg897/main/logo.png</logo>
+        <iconoradio>https://raw.githubusercontent.com/jlmarquez65/cfg897/main/radio.png</iconoradio>
+        <iconotv>https://raw.githubusercontent.com/jlmarquez65/cfg897/main/tv.png</iconotv>
+        <background>https://raw.githubusercontent.com/jlmarquez65/cfg897/main/fondoapp.jpg</background>
     </ui>
     <streams>
         <streamtv>https://183.giatvcdn.com/giatv/giatv-pastorenafm/pastorenafm/playlist.m3u8</streamtv>
