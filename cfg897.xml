@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<app_config version="1">
+    <ui>
+        <logo>https://jlmarquez65.github.io/cfg897/imagenes/logo.png</logo>
+        <iconoradio>https://jlmarquez65.github.io/cfg897imagenes/icono_radio.png</iconoradio>
+        <iconotv>https://jlmarquez65.github.io/cfg897/imagenes/icono_tv.png</iconotv>
+        <background>https://jlmarquez65.github.io/cfg897/imagenes/background.jpg</background>
+    </ui>
+    <streams>
+        <streamtv>https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8</streamtv>
+        <streamradio>https://stream.zeno.fm/demo-radio-stream</streamradio>
+    </streams>
+</app_config>
